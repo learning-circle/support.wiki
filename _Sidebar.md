@@ -10,5 +10,5 @@
 - [Für Lehrer](Anleitungen-Lehrer)
 
 **Community:**
-- [Discussions](https://github.com/IhrUsername/support/discussions)
-- [Issues melden](https://github.com/IhrUsername/support/issues)
+
+- [Forum](https://github.com/learning-circle/support/discussions/1)
