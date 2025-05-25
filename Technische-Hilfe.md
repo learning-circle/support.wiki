@@ -4,7 +4,7 @@ Support-Prozess - So bekommst du Hilfe 🆘
 
 Wenn du ein Problem mit der App hast, folge bitte diesen Schritten:
 
-1. **Selbsthilfe**: Überprüfe, ob deine Frage bereits in der [FAQ](FAQ.md) beantwortet wird
+1. **Selbsthilfe**: Überprüfe, ob deine Frage bereits in der [FAQ](FAQ) beantwortet wird
 2. **Browser-Probleme beheben**:
    - Aktualisiere deinen Browser auf die neueste Version
    - Deaktiviere Browser-Erweiterungen, die Probleme verursachen könnten
