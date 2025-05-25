@@ -39,10 +39,12 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App richtig zu verwenden. W
 
 Wenn du Hilfe brauchst:
 
-1. Frage deine Lehrkraft direkt über die Chat-Funktion
+1. Frage deine Lehrkraft
 2. Bei technischen Problemen:
+   - Wende dich an deine Eltern
    - Schau in die [Häufig gestellten Fragen (FAQ)](FAQ)
-   - Wende dich an deine Eltern oder Lehrer*innen
+   - wende Dich an Deine Lehrer*innen
+   - schau in der [Hilfeseite](Technische-Hilfe) nach, was Du noch tun kannst
 
 ## 🔒 Sicherheit im Internet
 
