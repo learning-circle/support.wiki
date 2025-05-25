@@ -12,10 +12,10 @@
 
 ## Hilfe im Forum
 
-Hier könnt ihr im Forum schauen, ob Eure Fragen vielleicht schon beantwortet wurden und ansonsten eine neue Diskussion starten.
+Hier könnt ihr im Forum schauen,git ob Eure Fragen vielleicht schon beantwortet wurden und ansonsten eine neue Diskussion starten.
 Um Fragen stellen zu können im Forum, müsst ihr einen Account bei github [erstellen](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) und euch damit anmelden.
 
 - [Abstimmungen](https://github.com/learning-circle/support/discussions/categories/abstimmungen)
 - [Ankündigungen](https://github.com/learning-circle/support/discussions/categories/ank%C3%BCndigungen)
 - [Ideen](https://github.com/learning-circle/support/discussions/categories/ideen)
-- [FAQ](https://github.com/learning-circle/support/discussions/categories/faq-häufig-gestellte-fragen)
+- [Fragen und Antworten](https://github.com/learning-circle/support/discussions/categories/fragen-und-antworten)
