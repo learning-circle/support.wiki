@@ -2,7 +2,7 @@
 
 **Erste Hilfe:**
 - [Erste Schritte](Erste-Schritte)
-- [FAQ](FAQ)
+- [FAQ](https://github.com/learning-circle/support/discussions/categories/faq-h%C3%A4ufig-gestellte-fragen)
 - [Technische Hilfe](Technische-Hilfe)
 
 **Anleitungen:**
@@ -11,4 +11,4 @@
 
 **Community:**
 
-- [Forum](https://github.com/learning-circle/support/discussions/1)
+- [Forum](https://github.com/learning-circle/support/discussions)
