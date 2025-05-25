@@ -4,18 +4,17 @@
 
 ## 📖 Bereiche
 
-- [Erste Schritte](Erste-Schritte) - So startet ihr mit dem Learning-Circle
+- [Überblick](ueberblick) - Was kann die Learning-Circle-App?
+- [Für Schüler](Anleitungen-Schueler) - Erste Schritte und Hilfe für Schüler*innen
+- [Für Lehrer](Anleitungen-Lehrer) - Erste Schritte und Hilfe für Lehrer*innen
 - [FAQ](FAQ) - Häufige Fragen und Antworten
 - [Technische Hilfe](Technische-Hilfe) - Bei technischen Problemen
-- [Für Schüler](Anleitungen-Schueler) - Anleitungen für Schüler*innen
-- [Für Lehrer](Anleitungen-Lehrer) - Anleitungen für Lehrer*innen
 
 ## Hilfe im Forum
 
 Hier könnt ihr im Forum schauen, ob Eure Fragen vielleicht schon beantwortet wurden und ansonsten eine neue Diskussion starten:
 
-- [FAQ](https://github.com/learning-circle/support/discussions/categories/faq-häufig-gestellte-fragen)
-- [Ideen](https://github.com/learning-circle/support/discussions/categories/ideen)
-- [Ankündigungen](https://github.com/learning-circle/support/discussions/categories/ank%C3%BCndigungen)
-- [Generelles](https://github.com/learning-circle/support/discussions/categories/generelles)
 - [Abstimmungen](https://github.com/learning-circle/support/discussions/categories/abstimmungen)
+- [Ankündigungen](https://github.com/learning-circle/support/discussions/categories/ank%C3%BCndigungen)
+- [Ideen](https://github.com/learning-circle/support/discussions/categories/ideen)
+- [FAQ](https://github.com/learning-circle/support/discussions/categories/faq-häufig-gestellte-fragen)
