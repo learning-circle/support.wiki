@@ -1,5 +1,3 @@
-# Anleitungen für Lehrerinnen und Lehrer 👨‍🏫👩‍🏫
-
 Diese umfassende Anleitung hilft Ihnen dabei, die Learning-Circle-App optimal für Ihren Unterricht einzusetzen.
 
 ## 🚀 Erste Schritte

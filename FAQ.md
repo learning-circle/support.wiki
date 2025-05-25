@@ -1,5 +1,3 @@
-# Häufig gestellte Fragen (FAQ)
-
 ## Technische Probleme lösen 🛠️
 
 ### Häufige Probleme und deren Lösungen

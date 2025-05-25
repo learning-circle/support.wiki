@@ -1,5 +1,3 @@
-# Anleitungen für Schülerinnen und Schüler 👋
-
 Diese Anleitung hilft dir dabei, die Learning-Circle-App richtig zu verwenden. Wenn du zwischen 9 und 16 Jahren alt bist, findest du hier alle wichtigen Infos!
 
 ## 👉 Erste Schritte

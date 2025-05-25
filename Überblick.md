@@ -1,4 +1,4 @@
-# Überblick - Wie funktioniert die Learning-Circle-App? 🧠
+Wie funktioniert die Learning-Circle-App? 🧠
 
 ## Für Schülerinnen und Schüler
 

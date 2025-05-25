@@ -5,7 +5,7 @@
 - [Technische Hilfe](Technische-Hilfe)
 
 **Anleitungen:**
-- [Für Schüler](Anleitungen-Schueler)
+- [Für Schüler](Anleitungen-Schüler)
 - [Für Lehrer](Anleitungen-Lehrer)
 
 **Forum:**

@@ -1,5 +1,4 @@
-
-# Support-Prozess - So bekommst du Hilfe 🆘
+Support-Prozess - So bekommst du Hilfe 🆘
 
 ## Bevor du den Support kontaktierst
 
