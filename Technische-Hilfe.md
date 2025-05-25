@@ -1,5 +1,20 @@
 Support-Prozess - So bekommst du Hilfe 🆘
 
+## Prozessbeschreibung
+
+Es gibt
+
+- Schüler
+- Lerncoaches
+- 1st-Level Support
+- 2nd-Level Support.
+
+Wenn einer ein Problem hat, das er selbst nicht lösen kann, wendet er sich an die nächste Support-Stufe, d.h.
+
+- Schüler bei Lerncoaches
+- Lerncoaches bei 1st-Level Support
+- 1st-Level Support bei 2nd-Level Support.
+
 ## Bevor du den Support kontaktierst
 
 Wenn du ein Problem mit der App hast, folge bitte diesen Schritten:
@@ -11,13 +26,13 @@ Wenn du ein Problem mit der App hast, folge bitte diesen Schritten:
    - Teste die App in einem anderen Browser
 3. **Neustart**: Starte deinen Computer oder dein Gerät neu
 
-Wenn das alles nicht geholfen hat,  **Kontaktiere den 1st-Level-Support**: Wende dich an deine Lehrkraft oder die IT-Unterstützung vom learning-circle.
+Wenn das alles nicht geholfen hat, kannst Du Dich an die nächste Support-Stufe wenden.
 
 ## Informationen, die für eine Fehlermeldung benötigt werden
 
 Wenn du den Support kontaktieren musst, solltest du folgende Informationen bereithalten:
 
-- **Dein Name** und deine **Rolle** (Schüler/in oder Lehrer/in)
+- **Dein Name** und deine **Rolle** (Schüler oder Lernncoach)
 - **Genauer Zeitpunkt** des Problems (Datum und Uhrzeit)
 - **Verwendetes Gerät** (Computer, Tablet oder Smartphone)
 - **Betriebssystem** und **Version** (Windows 11, macOS, iOS, Android)
@@ -30,8 +45,8 @@ Wenn du den Support kontaktieren musst, solltest du folgende Informationen berei
 
 ## GitHub Issues erstellen - 2nd Level Support
 
-Sollte der 1st Level Support nicht weiterkommen, kann er sich an den 2nd Level Support wenden.
-Dies funktioniert so, dass ein sogenanntes *Issue" erstellt wird auf dieser Seite: [Issues für learning-circle app](https://github.com/learning-circle/support/issues). 
+Sollte der 1st-Level-Support nicht weiterkommen, kann er sich an den 2nd-Level-Support wenden.
+Dies funktioniert so, dass ein sogenanntes *Issue* erstellt wird auf dieser Seite: [Issues für learning-circle app](https://github.com/learning-circle/support/issues).
 Dort rechts oben auf "New Issue" klicken und folgende Informationen eingeben:
 
 1. **Titel**: Kurze, klare Beschreibung des Problems
