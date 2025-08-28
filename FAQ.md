@@ -23,3 +23,17 @@
 - Schließe andere Tabs und Programme
 - Verwende eine stabile Internetverbindung (am besten WLAN statt mobiles Internet)
 - Aktualisiere deinen Browser auf die neueste Version
+
+### Welche Geräte, Betriebssysteme und Browser werden unterstützt?
+
+- Geräte: alle
+- Betriebssysteme: alle; IpadOS mit Einschränkungen (kein Screensharing)
+- Browser: Chrome, Brave, Edge und Safari. Mit Firefox geht es aktuell nicht.
+
+### Ich kann meinen Bildschirm nicht teilen
+
+- prüfe, dass Du ein unterstütztes Gerät verwendest. Safari auf Ipads wird nicht unterstützt.
+
+### Ich sehe nur einen schwarzen Bildschirm, wenn ich eine Session starte und kann mein Video nicht teilen
+
+- prüfe, ob Du einen unterstützten Browser verwendest.
