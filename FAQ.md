@@ -27,7 +27,7 @@
 ### Welche Geräte, Betriebssysteme und Browser werden unterstützt?
 
 - Geräte: alle
-- Betriebssysteme: alle; IpadOS mit Einschränkungen (kein Screensharing)
+- Betriebssysteme: generell alle; ABER Ipad OS hat Einschränkungen (kein Screensharing)
 - Browser: Chrome, Brave, Edge und Safari. Mit Firefox geht es aktuell nicht.
 
 ### Ich kann meinen Bildschirm nicht teilen
