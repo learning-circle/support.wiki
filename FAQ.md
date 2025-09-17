@@ -11,7 +11,7 @@
 - Prüfen Deine Internetgeschwindigkeit mit dem [speedtest](https://www.magenta.at/internet/speedtest). Du solltest mindestens 10 Mbit/s für Upload und Download haben
 - Erlaube dem Browser, auf deine Kamera und dein Mikrofon zuzugreifen
 - Schließe andere Programme, die Kamera oder Mikrofon verwenden
-- Verwende einen aktuellen Browser (Chrome, Firefox, Edge oder Safari)
+- Verwende einen aktuellen Browser (Chrome, Edge oder Safari)
 - Starte deinen Computer neu und versuche es noch einmal
 
 ### Dokumente können nicht hochgeladen werden
