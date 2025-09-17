@@ -4,7 +4,7 @@ Support-Prozess - So bekommst du Hilfe 🆘
 
 Es gibt
 
-- Schüler
+- Schüler*innen
 - Lerncoaches
 - 1st-Level Support
 - 2nd-Level Support.
