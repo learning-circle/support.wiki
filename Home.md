@@ -1,4 +1,4 @@
-# Willkommen zur Support Wiki für die Learning-Circle-App!
+# Willkommen im Hilfe- und Supportbereich der Learning-Circle-App!
 
  Hier findet ihr alle wichtigen Informationen.
 
