@@ -35,20 +35,20 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unt
 3. Klicke auf "Join Meeting" im sich dann öffnenden Fenster
 4. Zum Beenden hast du zwei Möglichkeiten:
  - Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen
- - Wenn du "Meeting beenden" auswählst, ist der Termin beendet und kann nicht wieder gestartet werden.
+ - Wenn du "Meeting beenden" auswählst, ist der Termin beendet und kann nicht wieder gestartet werden
 
 ## 🛡️ Datenschutz und Sicherheit
 
 ### Empfehlungen für den sicheren Umgang
 
-1. Verwenden Sie ein sicheres Passwort
-2. Loggen Sie sich aus, wenn Sie den Computer verlassen
-3. Laden Sie keine sensiblen Schülerdaten hoch
-4. Holen Sie bei Bedarf Einverständniserklärungen der Eltern ein
-5. Weisen Sie Schüler*innen auf sicheres Verhalten im Internet hin
+1. Verwende ein starkes und sicheres Passwort
+2. Logge dich aus, wenn du den Computer verlässt
+3. Lade keine sensiblen Schüler*innendaten hoch
+4. Hole bei Bedarf die Einverständniserklärung der Eltern ein.
+5. Informiere deine Schüler*innen über sicheres Verhalten im Internet
 
 ---
 
-Wir wünschen Ihnen viel Erfolg beim Unterrichten mit der Learning-Circle-App!
+Wir wünschen dir viel Erfolg beim Unterrichten mit der Learning-Circle-App!
 
-Haben Sie Verbesserungsvorschläge oder Feedback zur Plattform? Teilen Sie uns diese gerne im [Forum](https://github.com/learning-circle/support/discussions/categories/ideen) mit.
+Hast du Probleme oder Verbesserungsvorschläge zur Plattform? Dann teile sie gerne mit uns im[Forum](https://github.com/learning-circle/support/discussions/categories/ideen)
