@@ -28,10 +28,10 @@ Bitte schick uns folgende Infos, damit wir das IT-Tool Problem beheben können:
 
 
 
-Zusätzlich gibt es noch folgende Zielgruppenorientierten Informationen
+Zusätzlich Informationen zu technischen Problemen findest du hier:
 
 - [für Schüler/Lerncoaches](Supportinfos-für-Schüler-und-Lerncoaches)
-- [für den 1st-Level Support](Supportinfos-für-1st-Level-Support)
+- [für den 2st-Level Support](Supportinfos-für-1st-Level-Support)
 
 ## Wie den Support kontaktieren?
 
