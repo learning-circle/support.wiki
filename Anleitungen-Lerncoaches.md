@@ -20,20 +20,21 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unt
 
 ### Video-Meetings erstellen
 
-1. Öffnen Sie den Bereich Kalender
-2. Gehen Sie auf "Session anlegen"
-3. Legen Sie fest:
+1. Öffne den Bereich Kalender
+2. Gehe auf "Session anlegen"
+3. Lege fest:
    - Titel des Meetings
    - Datum und Uhrzeit
-4. Fügen Sie den Schüler hinzu in der Dropdown-Liste
-5. Klicken Sie auf "Speichern"
+4. Wähle den/die Schüler*in in der Dropdown-Liste aus.
+5. Klicke auf "Speichern"
 
-### Ein Meeting durchführen
+### Ein Online-Meeting durchführen
 
-1. Öffnen Sie Kalender
-2. Klicken Sie im Kalender auf das von Ihnen zuvor erstellte Treffen
-3. Klicken Sie auf "Join Meeting" im sich dann öffnenden Fenster
-4. Wenn Sie "Auflegen" klicken, können sie sich danach wieder einwählen, wenn Sie "Meeting beenden" ist der Termin beendet und kann nicht wieder gestartet werden.
+1. Öffne den Kalender
+2. Klicke im Kalender auf das von dir erstellte Online-Meeting
+3. Klicke auf "Join Meeting" im sich dann öffnenden Fenster
+4. Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen.
+Achtung: Wenn du "Meeting beenden" auswählst, ist der Termin beendet und kann nicht wieder gestartet werden.
 
 ## 🛡️ Datenschutz und Sicherheit
 
