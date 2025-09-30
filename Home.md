@@ -10,7 +10,7 @@
 - [FAQ](FAQ) - Häufige Fragen & Antworten
 - [Technische Hilfe](Technische-Hilfe) - Unterstützung bei Problemen
 
-## Hilfe im Forum
+## 💬 Austausch & Hilfe im Forum
 
 Hier könnt ihr im Forum schauen,git ob Eure Fragen vielleicht schon beantwortet wurden und ansonsten eine neue Diskussion starten.
 Um Fragen stellen zu können im Forum, müsst ihr einen Account bei github [erstellen](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) und euch damit anmelden.
