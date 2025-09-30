@@ -12,7 +12,11 @@
 
 ## 💬 Austausch & Hilfe im Forum
 
-Hier könnt ihr im Forum schauen,git ob Eure Fragen vielleicht schon beantwortet wurden und ansonsten eine neue Diskussion starten.
+Im Forum könnt ihr Antworten finden, neue Fragen stellen und eure Ideen teilen.
+So helfen wir uns gegenseitig und sammeln Lösungen für alle.
+
+Schaut zuerst nach, ob eure Frage schon beantwortet wurde. Wenn nicht, könnt ihr eine neue Diskussion starten. 
+
 Um Fragen stellen zu können im Forum, müsst ihr einen Account bei github [erstellen](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home) und euch damit anmelden.
 
 - [Ankündigungen](https://github.com/learning-circle/support/discussions/categories/ank%C3%BCndigungen)
