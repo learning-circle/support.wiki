@@ -9,12 +9,12 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unt
 3. Gebe deine Accountdaten ein
 4. Klicke auf "Einloggen"
 
-### 2. Ihr Lehrerprofil einrichten
+### 2. Lerncoachprofil einrichten
 
-1. Klicken Sie ganz rechts oben auf "Dein Profil"
-2. Laden Sie ein Profilbild hoch, wenn Sie möchten
-3. Füllen Sie die persönlichen Informationen aus
-4. Klicken Sie auf "Speichern"
+1. Klicke oben rechts auf „Dein Profil“.
+2. Lade ein Profilbild hoch (optional).
+3. Ergänze deine persönlichen Informationen.
+4. Klicke auf "Speichern". 
 
 ## 📆 Termine und Meetings planen
 
