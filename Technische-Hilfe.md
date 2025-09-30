@@ -1,12 +1,13 @@
 
 ## 🆘 Support-Prozess – So bekommst du Hilfe
 
-Es gibt
+So gehst du vor, wenn du Hilfe brauchst. Wir haben einen festen Ablauf. Frag immer zuerst die nächste Anlaufstelle, bevor du weitergehst:
 
-- Schüler*innen
-- Lerncoaches
-- 1st-Level Support
-- 2nd-Level Support.
+- Schüler*innen → Lerncoaches
+
+- Lerncoaches → 1st-Level-Support
+
+- 1st-Level-Support → 2nd-Level-Support
 
 Wenn einer ein Problem hat, das er selbst nicht lösen kann, wendet er sich an die nächste Support-Stufe, d.h.
 
