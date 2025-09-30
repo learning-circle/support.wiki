@@ -4,17 +4,17 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unt
 
 ### 1. Registrierung und Anmeldung
 
-1. Du bekommst deine Login-Daten direkt vom Learning-Circle-Team zugeschickt.
+1. Du bekommst deine Login-Daten direkt vom Learning-Circle-Team zugeschickt
 2. Öffne die [Learning-Circle-App](https://learning-circle.app/login) in deinem Browser
 3. Gebe deine Accountdaten ein
 4. Klicke auf "Einloggen"
 
 ### 2. Lerncoachprofil einrichten
 
-1. Klicke oben rechts auf „Dein Profil“.
-2. Lade ein Profilbild hoch (optional).
-3. Ergänze deine persönlichen Informationen.
-4. Klicke auf "Speichern". 
+1. Klicke oben rechts auf „Dein Profil“
+2. Lade ein Profilbild hoch (optional)
+3. Ergänze deine persönlichen Informationen
+4. Klicke auf "Speichern"
 
 ## 📆 Termine und Meetings planen
 
@@ -25,7 +25,7 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unt
 3. Lege fest:
    - Titel des Meetings
    - Datum und Uhrzeit
-4. Wähle den/die Schüler*in in der Dropdown-Liste aus.
+4. Wähle den/die Schüler*in in der Dropdown-Liste aus
 5. Klicke auf "Speichern"
 
 ### Ein Online-Meeting durchführen
@@ -33,8 +33,9 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unt
 1. Öffne den Kalender
 2. Klicke im Kalender auf das von dir erstellte Online-Meeting
 3. Klicke auf "Join Meeting" im sich dann öffnenden Fenster
-4. Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen.
-Achtung: Wenn du "Meeting beenden" auswählst, ist der Termin beendet und kann nicht wieder gestartet werden.
+4. Zum Beenden hast du zwei Möglichkeiten:
+ - Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen
+ - Wenn du "Meeting beenden" auswählst, ist der Termin beendet und kann nicht wieder gestartet werden.
 
 ## 🛡️ Datenschutz und Sicherheit
 
