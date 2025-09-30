@@ -8,7 +8,7 @@
 - [Für Schüler*innen](Anleitungen-Schüler*innen) - Erste Schritte & Hilfe 
 - [Für Lerncoaches](Anleitungen-Lehrer) - Erste Schritte & Hilfe 
 - [FAQ](FAQ) - Häufige Fragen & Antworten
-- [Technische Hilfe](Technische-Hilfe) - Unterstützung bei Problemen
+- [Technische Hilfe](Technische-Hilfe) 
 
 ## 💬 Austausch & Hilfe im Forum
 
