@@ -51,4 +51,4 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unt
 
 Wir wünschen dir viel Erfolg beim Unterrichten mit der Learning-Circle-App!
 
-Hast du Probleme oder Verbesserungsvorschläge zur Plattform? Dann teile sie gerne mit uns im[Forum](https://github.com/learning-circle/support/discussions/categories/ideen)
+Hast du Probleme oder Verbesserungsvorschläge zur Plattform? Dann teile sie gerne mit uns im [Forum](https://github.com/learning-circle/support/discussions/categories/ideen)
