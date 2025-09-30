@@ -5,8 +5,8 @@
 - [Technische Hilfe](Technische-Hilfe)
 
 **Anleitungen:**
-- [Für Schüler](Anleitungen-Schüler)
-- [Für Lehrer](Anleitungen-Lehrer)
+- [Für Schüler*innen](Anleitungen-Schüler*innen)
+- [Für Lerncoaches](Anleitungen-Lerncoaches)
 
 **Forum:**
 
