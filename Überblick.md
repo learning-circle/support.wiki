@@ -1,8 +1,8 @@
 Wie funktioniert die Learning-Circle-App? 🧠
 
-## Für Schülerinnen und Schüler
+## Für Schüler*innen
 
-Die Learning-Circle-App ist eine digitale Plattform, wo Schüler mit Lerncoaches per Videokonferenzen lernen können. Das kannst Du machen:
+Die Learning-Circle-App ist eine digitale Plattform, bei der Schüler*innen mit Lerncoaches per Videokonferenzen lernen können. 
 
 1. **Anmelden**: Erstelle einen Account oder logge dich mit deinen Zugangsdaten ein
 2. **Videokonferenzen**: Nimm an Video-Meetings teil, teile Dokumente und arbeite zusammen mit Lerncoaches an Aufgaben
