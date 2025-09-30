@@ -9,6 +9,8 @@ Mit der App kannst du einfach online lernen. Das sind die wichtigsten Schritte:
 1. **Anmelden**: Erstelle einen Account oder logge dich mit deinen Zugangsdaten an. 
 2. **Videokonferenzen**: Nimm an Video-Meetings teil, teile Dokumente und arbeite zusammen mit Lerncoaches an Aufgaben
 
+
+
 ### Für Lerncoaches 
 
 Als Lerncoach habt Ihr zusätzliche Funktionen:
