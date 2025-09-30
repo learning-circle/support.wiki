@@ -1,13 +1,13 @@
-Diese umfassende Anleitung hilft Ihnen dabei, die Learning-Circle-App optimal für Ihren Unterricht einzusetzen.
+Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unterricht einzusetzen.
 
 ## 🚀 Erste Schritte
 
 ### 1. Registrierung und Anmeldung
 
-1. Kontaktieren Sie den Support, um einen Lehrer-Account zu erhalten
-2. Öffnen Sie die [Learning-Circle-App](https://learning-circle.app/login) in Ihrem Browser
-3. Geben Sie Ihre Accountdaten ein
-4. Klicken Sie auf "Einloggen"
+1. Du bekommst deine Login-Daten direkt vom Learning-Circle-Team zugeschickt.
+2. Öffne die [Learning-Circle-App](https://learning-circle.app/login) in deinem Browser
+3. Gebe deine Accountdaten ein
+4. Klicke auf "Einloggen"
 
 ### 2. Ihr Lehrerprofil einrichten
 
