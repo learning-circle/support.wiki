@@ -23,7 +23,7 @@ Um Fragen stellen zu können im Forum, müsst ihr einen Account bei github [erst
 Hier findet ihr aktuelle Infos und Neuigkeiten rund um die Learning-Circle-App.
 
 - [Ideen](https://github.com/learning-circle/support/discussions/categories/ideen)
-Habt ihr Vorschläge oder Wünsche? Teilt sie hier – wir freuen uns auf eure Ideen!
+Habt ihr Vorschläge oder Wünsche? Teilt sie hier!
 
 - [Fragen und Antworten](https://github.com/learning-circle/support/discussions/categories/fragen-und-antworten)
-Hier kannst du deine Fragen stellen. Andere können dir helfen – und du kannst auch ihre Fragen beantworten.
+Hier kannst du deine Fragen stellen. Andere können dir helfen und du kannst auch ihre Fragen beantworten.
