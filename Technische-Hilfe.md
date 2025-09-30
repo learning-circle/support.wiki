@@ -1,6 +1,5 @@
-Support-Prozess - So bekommst du Hilfe 🆘
 
-## Prozessbeschreibung
+## 🆘 Support-Prozess – So bekommst du Hilfe
 
 Es gibt
 
