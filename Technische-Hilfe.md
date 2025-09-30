@@ -14,7 +14,7 @@ So gehst du vor, wenn du Hilfe brauchst. Wir haben einen festen Ablauf. Frag imm
 
 Der 1st-Level-Support ist diese Website. Hier findest du Hilfe bei technischen Schwierigkeiten und Antworten auf häufige Fragen.
 
-Was ist der 2nd-Level-Support?
+**Was ist der 2nd-Level-Support?** 
 
 Kontaktiere das Learning-Circle-Team. 
 Bitte schick uns folgende Infos, damit wir das IT-Tool Problem beheben können:
