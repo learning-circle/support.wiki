@@ -6,7 +6,7 @@ Die Learning-Circle-App ist eine digitale Plattform, bei der Schüler*innen mit 
 
 Mit der App kannst du einfach online lernen. Das sind die wichtigsten Schritte:
 
-1. **Anmelden**: Erstelle einen Account oder logge dich mit deinen Zugangsdaten an. 
+1. **Anmelden**: Erstelle einen Account oder logge dich mit deinen Zugangsdaten ein. 
 2. **Videokonferenzen**: Nimm an Video-Meetings teil, teile Dokumente und arbeite zusammen mit Lerncoaches an Aufgaben
 
 
