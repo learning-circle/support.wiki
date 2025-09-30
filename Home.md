@@ -5,10 +5,10 @@
 ## 📖 Bereiche
 
 - [Überblick](Überblick) - Was kann die Learning-Circle-App?
-- [Für Schüler*innen](Anleitungen-Schüler*innen) - Erste Schritte und Hilfe für Schüler*innen
-- [Für Lerncoaches](Anleitungen-Lehrer) - Erste Schritte und Hilfe für Lerncoaches
-- [FAQ](FAQ) - Häufige Fragen und Antworten
-- [Technische Hilfe](Technische-Hilfe) - Bei technischen Problemen
+- [Für Schüler*innen](Anleitungen-Schüler*innen) - Erste Schritte & Hilfe 
+- [Für Lerncoaches](Anleitungen-Lehrer) - Erste Schritte & Hilfe 
+- [FAQ](FAQ) - Häufige Fragen & Antworten
+- [Technische Hilfe](Technische-Hilfe) - Unterstützung bei Problemen
 
 ## Hilfe im Forum
 
