@@ -6,7 +6,7 @@
 
 **Anleitungen:**
 - [Für Schüler*innen](Anleitungen-Schüler*innen)
-- [Für Lern-Coaches](Anleitungen-Lerncoaches)
+- [Für Lern-Coaches](Anleitungen-für-Lerncoaches)
 
 **Forum:**
 
