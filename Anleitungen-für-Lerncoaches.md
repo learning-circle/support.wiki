@@ -1,4 +1,4 @@
-Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unterricht einzusetzen.
+Diese Anleitung hilft dir dabei, das IT TOOL optimal für deinen Unterricht einzusetzen.
 
 ## 🚀 Erste Schritte
 
@@ -20,33 +20,35 @@ Diese Anleitung hilft dir dabei, die Learning-Circle-App optimal für deinen Unt
 
 ### Video-Meetings erstellen
 
-1. Öffnen Sie den Bereich Kalender
-2. Gehen Sie auf "Session anlegen"
-3. Legen Sie fest:
+1. Öffne den Bereich Kalender
+2. Gehe auf "Session anlegen"
+3. Lege fest:
    - Titel des Meetings
    - Datum und Uhrzeit
-4. Fügen Sie den Schüler hinzu in der Dropdown-Liste
-5. Klicken Sie auf "Speichern"
+4. Füge den/die Schüler*in hinzu in der Dropdown-Liste
+5. Klicke auf "Speichern"
 
 ### Ein Meeting durchführen
 
-1. Öffnen Sie Kalender
-2. Klicken Sie im Kalender auf das von Ihnen zuvor erstellte Treffen
-3. Klicken Sie auf "Join Meeting" im sich dann öffnenden Fenster
-4. Wenn Sie "Auflegen" klicken, können sie sich danach wieder einwählen, wenn Sie "Meeting beenden" ist der Termin beendet und kann nicht wieder gestartet werden.
+1. Öffne den Kalender
+2. Klicke im Kalender auf das von Dir zuvor erstellte Treffen
+3. Klicke auf "Join Meeting" im sich dann öffnenden Fenster
+4. Um das Meeting zu beenden gibt es zwei Möglichkeiten. 
+- Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen 
+- Wenn du "Meeting beenden"auswählst,  ist der Termin beendet und kann nicht wieder gestartet werden
 
 ## 🛡️ Datenschutz und Sicherheit
 
 ### Empfehlungen für den sicheren Umgang
 
-1. Verwenden Sie ein sicheres Passwort
-2. Loggen Sie sich aus, wenn Sie den Computer verlassen
-3. Laden Sie keine sensiblen Schülerdaten hoch
-4. Holen Sie bei Bedarf Einverständniserklärungen der Eltern ein
-5. Weisen Sie Schüler*innen auf sicheres Verhalten im Internet hin
+1. Verwende ein sicheres Passwort
+2. Logge dich aus, wenn du den Computer verlässt
+3. Lade keine sensiblen Schülerdaten hoch
+4. Hole bei Bedarf Einverständniserklärungen der Eltern ein
+5. Weise die Schüler*innen auf sicheres Verhalten im Internet hin
 
 ---
 
-Wir wünschen Ihnen viel Erfolg beim Unterrichten mit der Learning-Circle-App!
+Wir wünschen Dir viel Erfolg beim Unterrichten mit dem IT TOOL!
 
 Haben Sie Verbesserungsvorschläge oder Feedback zur Plattform? Teilen Sie uns diese gerne im [Forum](https://github.com/learning-circle/support/discussions/categories/ideen) mit.
