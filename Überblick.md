@@ -11,9 +11,9 @@ Mit der App kannst du einfach online lernen. Das sind die wichtigsten Schritte:
 
 
 
-### Für Lerncoaches 
+### Für Lern-Coaches 
 
-Als Lerncoach habt Ihr zusätzliche Funktionen:
+Als Lern-Coach habt Ihr zusätzliche Funktionen:
 
 1. **Termine planen**: Plane & lege Online-Meetings mit deinen Schüler*innen fest.
 2. **Material teilen**: Lade Dokumente, Links oder Videos hoch und stelle sie zur Verfügung.
