@@ -3,9 +3,9 @@
 
 So gehst du vor, wenn du Hilfe brauchst. Wir haben einen festen Ablauf. Frag immer zuerst die nächste Support-Stufe, bevor du weitergehst:
 
-- Schüler*innen → Lerncoaches
+- Schüler*innen → Lern-Coaches*
 
-- Lerncoaches → 1st-Level-Support
+- Lern-Coaches* → 1st-Level-Support
 
 - 1st-Level-Support → 2nd-Level-Support
 
