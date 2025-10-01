@@ -1,7 +1,7 @@
 ## 📚 Navigation
 
 **Erste Hilfe:**
-- [FAQ](FAQ)
+- [Häufige Probleme & Lösungen](Häufige Probleme & Lösungen)
 - [Technische Hilfe](Technische-Hilfe)
 
 **Anleitungen:**
