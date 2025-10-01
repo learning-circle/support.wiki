@@ -1,12 +1,12 @@
-# Hilfe & Support zur Learning-Circle-App!
+# Hilfe & Support zum Learning Circle IT TOOL!
 
  Hier findet ihr alle wichtigen Informationen.
 
 ## 📖 Bereiche
 
-- [Überblick](Überblick) - Was kann die Learning-Circle-App?
+- [Überblick](Überblick) - Was kann das Learning Circle IT TOOL?
 - [Für Schüler*innen](Anleitungen-Schüler*innen) - Erste Schritte & Hilfe 
-- [Für Lern-Coaches](Anleitungen-Lehrer) - Erste Schritte & Hilfe 
+- [Für Lern-Coaches*](Anleitungen-Lehrer) - Erste Schritte & Hilfe 
 - [FAQ](FAQ) - Häufige Fragen & Antworten
 - [Technische Hilfe](Technische-Hilfe) 
 
