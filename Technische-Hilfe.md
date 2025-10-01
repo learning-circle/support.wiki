@@ -48,3 +48,9 @@ Um die Reproduzierbarkeit zu überprüfen, solltest du:
 - Dokumentieren, ob das Problem immer, manchmal oder nur einmal aufgetreten ist
 
 Diese Informationen helfen dem Support erheblich bei der Behebung des Problems!
+
+**Kontaktdaten des Learning Circle Teams:**
+
+Slack Nachrichten an @Jenny, @Laura und @Justine
+E-Mail: hallo@learning-circle.eu
+Tel.: +43 139503480
