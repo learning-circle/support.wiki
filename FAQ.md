@@ -1,4 +1,4 @@
-## Häufige Probleme und deren Lösungen
+## Häufige Probleme und deren Lösungen (FAQ)
 
 ### Login funktioniert nicht
 
