@@ -2,7 +2,7 @@
 
 **Anleitungen:**
 - [Für Schüler*innen](Anleitungen-Schüler*innen)
-- [Für Lern-Coaches](Anleitungen-für-Lerncoaches)
+- [Für Lern-Coaches*](Anleitungen-für-Lerncoaches)
 
 **Erste Hilfe:**
 - [Häufige Probleme & Lösungen](FAQ)
