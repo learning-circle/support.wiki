@@ -33,6 +33,17 @@ Bitte schick uns folgende Infos, damit wir das IT-Tool Problem beheben können:
 - Was genau ist passiert? → Bitte beschreib **Schritt für Schritt**, was du gemacht hast, bevor das Problem aufgetreten ist. (Beispiel: Ich wollte eine neue Stunde für [Name des SuS] eintragen → auf “Einheit anlegen” geklickt → Fehlermeldung kam.) 
 - **Screenshot** (falls möglich) → Wenn du einen Screenshot machen kannst, hilft uns das sehr weiter
 
-**Was bedeutet "Reproduzierbarkeit"?**
 
-Ob ein Problem reproduzierbar ist beeinflusst, wie schnell der Support Dir helfen kann. Probleme, die sich klar nachstellen lassen und häufiger auftreten, können meist viel schneller gelöst werden.
+
+**Das ist für die Fehlerbehebung sehr wichtig:**
+
+**Reproduzierbare Probleme**: Lassen sich durch bestimmte Schritte wiederholt erzeugen. Diese können oft schneller behoben werden.
+Nicht reproduzierbare Probleme: Treten nur einmalig oder unregelmäßig auf. Diese sind schwieriger oder mitunter gar nicht zu beheben.
+
+Um die Reproduzierbarkeit zu überprüfen, solltest du:
+
+- Die genauen Schritte aufschreiben, die zum Problem führen
+- Dieselben Schritte erneut durchführen und beobachten, ob das Problem wieder auftritt
+- Dokumentieren, ob das Problem immer, manchmal oder nur einmal aufgetreten ist
+
+Diese Informationen helfen dem Support erheblich bei der Behebung des Problems!
