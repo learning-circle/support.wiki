@@ -3,15 +3,16 @@
 ### Login funktioniert nicht
 
 - Prüfe, ob du die richtige E-Mail-Adresse eingegeben hast
-- Überprüfe, ob Caps-Lock aktiviert ist
+- Überprüfe, ob die Groß- & Kleinschreibung deiner Login Daten richtig ist
 
 ### Video-Meeting funktioniert nicht
 
 - Überprüfe deine Internetverbindung
-- Prüfen Deine Internetgeschwindigkeit mit dem [speedtest](https://www.magenta.at/internet/speedtest). Du solltest mindestens 10 Mbit/s für Upload und Download haben
+- Prüfe Deine Internetgeschwindigkeit mit dem [speedtest](https://www.magenta.at/internet/speedtest). Du solltest mindestens 10 Mbit/s für Upload und Download haben
 - Erlaube dem Browser, auf deine Kamera und dein Mikrofon zuzugreifen
 - Schließe andere Programme, die Kamera oder Mikrofon verwenden
 - Verwende einen aktuellen Browser (Chrome, Edge oder Safari)
+- Achtung:Das IT TOOL funktioniert nicht mit Firefox! 
 - Starte deinen Computer neu und versuche es noch einmal
 
 ### Dokumente können nicht hochgeladen werden
