@@ -13,9 +13,9 @@
 ## 💬 Austausch & Hilfe im Forum
 
 Im Forum könnt ihr Antworten für technische Probleme finden. 
-Schaut zuerst nach, ob eure Frage schon beantwortet wurde. Wenn nicht, könnt ihr euch über Slack oder Telefonisch an das Learning Circle Team wenden. 
+Schaut zuerst nach, ob eure Frage schon beantwortet wurde. Wenn nicht, könnt ihr euch Telefonisch oder über Slack an das Learning Circle Team wenden. 
 
-Habt ihr Vorschläge oder Wünsche? Teilt sie auch gerne mit dem Learning Circle Team!
+Habt ihr Verbesserungsideen oder Wünsche? Teilt sie auch gerne mit dem Learning Circle Team!
 
 
 - [Ankündigungen](https://github.com/learning-circle/support/discussions/categories/ank%C3%BCndigungen)
