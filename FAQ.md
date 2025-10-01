@@ -12,7 +12,7 @@
 - Erlaube dem Browser, auf deine Kamera und dein Mikrofon zuzugreifen
 - Schließe andere Programme, die Kamera oder Mikrofon verwenden
 - Verwende einen aktuellen Browser (Chrome, Edge oder Safari)
-- Achtung:Das IT TOOL funktioniert nicht mit Firefox! 
+- Achtung: Das IT TOOL funktioniert nicht mit Firefox! 
 - Starte deinen Computer neu und versuche es noch einmal
 
 ### Dokumente können nicht hochgeladen werden
@@ -29,7 +29,7 @@
 
 - Geräte: alle
 - Betriebssysteme: generell alle; ABER Ipad OS hat Einschränkungen (kein Screensharing)
-- Browser: Chrome, Brave, Edge und Safari. Mit Firefox geht es aktuell nicht.
+- Browser: Chrome, Brave, Edge und Safari. Mit Firefox funktioniert das IT TOOL nicht.
 
 ### Ich kann meinen Bildschirm nicht teilen
 
@@ -37,4 +37,4 @@
 
 ### Ich sehe nur einen schwarzen Bildschirm, wenn ich eine Session starte und kann mein Video nicht teilen
 
-- Prüfe, ob Du einen unterstützten Browser verwendest.
+- Prüfe, ob Du einen unterstützten Browser (Chrome, Brave, Edge oder Safari) verwendest.
