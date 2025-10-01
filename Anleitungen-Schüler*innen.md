@@ -21,6 +21,6 @@ Mit dieser Anleitung lernst du Schritt für Schritt, wie du die Learning-Circle-
 1. Öffne den Kalender
 2. Klicke im Kalender auf das Treffen
 3. Klicke auf "Join Meeting" im sich dann öffnenden Fenster
-4. Um das Meeting zu beenden, gibt es zwei Möglichkeiten. 
+4. Um das Meeting zu beenden, gibt es zwei Möglichkeiten:  
 - Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen 
 - Wenn du "Meeting beenden"auswählst, ist der Termin beendet und kann nicht wieder gestartet werden
