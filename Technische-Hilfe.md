@@ -34,11 +34,3 @@ Bitte schick uns folgende Infos, damit wir das IT-Tool Problem beheben können:
 - **Screenshot** (falls möglich) → Wenn du einen Screenshot machen kannst, hilft uns das sehr weiter
 
 
-
-
-Zusätzlich Informationen zu technischen Problemen findest du hier:
-
-- [für Schüler/Lerncoaches](Supportinfos-für-Schüler-und-Lerncoaches)
-- [für den 2nd-Level Support](Supportinfos-für-1st-Level-Support)
-
-
