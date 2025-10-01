@@ -38,7 +38,8 @@ Bitte schick uns folgende Infos, damit wir das IT-Tool Problem beheben können:
 **Das ist für die Fehlerbehebung sehr wichtig:**
 
 **Reproduzierbare Probleme**: Lassen sich durch bestimmte Schritte wiederholt erzeugen. Diese können oft schneller behoben werden.
-Nicht reproduzierbare Probleme: Treten nur einmalig oder unregelmäßig auf. Diese sind schwieriger oder mitunter gar nicht zu beheben.
+
+**Nicht reproduzierbare Probleme:** Treten nur einmalig oder unregelmäßig auf. Diese sind schwieriger oder mitunter gar nicht zu beheben.
 
 Um die Reproduzierbarkeit zu überprüfen, solltest du:
 
