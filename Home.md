@@ -6,7 +6,7 @@
 
 - [Überblick](Überblick) - Was kann das Learning Circle IT TOOL?
 - [Für Schüler*innen](Anleitungen-Schüler*innen) - Erste Schritte & Hilfe 
-- [Für Lern-Coaches*](Anleitungen-Lehrer) - Erste Schritte & Hilfe 
+- [Für Lern-Coaches*](Anleitungen-für-Lerncoaches) - Erste Schritte & Hilfe 
 - [FAQ](FAQ) - Häufige Fragen & Antworten
 - [Technische Hilfe](Technische-Hilfe) 
 
