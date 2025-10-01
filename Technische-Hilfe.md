@@ -33,4 +33,6 @@ Bitte schick uns folgende Infos, damit wir das IT-Tool Problem beheben können:
 - Was genau ist passiert? → Bitte beschreib **Schritt für Schritt**, was du gemacht hast, bevor das Problem aufgetreten ist. (Beispiel: Ich wollte eine neue Stunde für [Name des SuS] eintragen → auf “Einheit anlegen” geklickt → Fehlermeldung kam.) 
 - **Screenshot** (falls möglich) → Wenn du einen Screenshot machen kannst, hilft uns das sehr weiter
 
+**Was bedeutet "Reproduzierbarkeit"?**
 
+Ob ein Problem reproduzierbar ist beeinflusst, wie schnell der Support Dir helfen kann. Probleme, die sich klar nachstellen lassen und häufiger auftreten, können meist viel schneller gelöst werden.
