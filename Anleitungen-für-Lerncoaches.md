@@ -4,17 +4,17 @@ Diese Anleitung hilft dir dabei, das IT TOOL optimal für deinen Unterricht einz
 
 ### 1. Registrierung und Anmeldung
 
-1. Du bekommst deine Login-Daten direkt vom Learning-Circle-Team zugeschickt.
-2. Öffne die [Learning-Circle-App](https://learning-circle.app/login) in deinem Browser
+1. Du bekommst deine Login-Daten direkt vom Learning-Circle-Team zugeschickt
+2. Öffne das [Learning-Circle-IT-TOOL](https://learning-circle.app/login) in deinem Browser
 3. Gebe deine Accountdaten ein
 4. Klicke auf "Einloggen"
 
 ### 2. Lerncoachprofil einrichten
 
-1. Klicke oben rechts auf „Dein Profil“.
-2. Lade ein Profilbild hoch (optional).
-3. Ergänze deine persönlichen Informationen.
-4. Klicke auf "Speichern". 
+1. Klicke oben rechts auf „Dein Profil“
+2. Lade ein Profilbild hoch (optional)
+3. Ergänze deine persönlichen Informationen
+4. Klicke auf "Speichern"
 
 ## 📆 Termine und Meetings planen
 
