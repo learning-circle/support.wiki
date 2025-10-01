@@ -12,9 +12,9 @@ So gehst du vor, wenn du Hilfe brauchst. Wir haben einen festen Ablauf. Frag imm
 
 ## Wie den Support kontaktieren?
 
-1. **Schüler*innen oder Eltern** schreiben eine Nachricht, z.B. per Whatsapp oder kontaktieren telefonisch Ihre **Lern-Coaches***
-2. **Lern-Coaches** wenden sich an den **1st-Level-Support** über das Forum im Bereich [Fragen und Antworten](https://github.com/learning-circle/support/discussions/categories/fragen-und-antworten) (ein kostenloser Github-Account wird benötigt) oder per Email oder Telefon an den 1st-Level-Support
-3. Wenn das Problem nicht gelöst werden konnte, kontaktiert ihr das Learning-Circle-Team - den **2nd-Level Support** indem ein [Issue](https://github.com/learning-circle/support/issues) erstellt wird oder in dringenderen Fällen per Email oder Telefon.
+1. **Schüler*innen oder Eltern/Erziehungsberechtigte** informieren Ihre **Lern-Coaches*** z.B. per Whatsapp oder Telefonisch
+2. **Lern-Coaches*** finden im Forum und im Bereich [Fragen und Antworten](https://github.com/learning-circle/support/discussions/categories/fragen-und-antworten) hilfreiche Lösungen. Dort werden häufige Fragen geklärt, typische Fehler beschrieben und passende Lösungen bereitgestellt.
+3. Wenn das Problem nicht gelöst werden konnte, kontaktieren die Lern-Coaches* das Learning-Circle-Team - also den **2nd-Level Support** per Slack oder in dringenderen Fällen per Email oder Telefon.
 
 
 
