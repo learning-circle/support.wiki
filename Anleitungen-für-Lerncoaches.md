@@ -33,7 +33,7 @@ Diese Anleitung hilft dir dabei, das IT TOOL optimal für deinen Unterricht einz
 1. Öffne den Kalender
 2. Klicke im Kalender auf das von Dir zuvor erstellte Treffen
 3. Klicke auf "Join Meeting" im sich dann öffnenden Fenster
-4. Um das Meeting zu beenden gibt es zwei Möglichkeiten. 
+4. Um das Meeting zu beenden, gibt es zwei Möglichkeiten: 
 - Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen 
 - Wenn du "Meeting beenden"auswählst,  ist der Termin beendet und kann nicht wieder gestartet werden
 
