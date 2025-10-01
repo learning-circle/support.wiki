@@ -2,7 +2,7 @@
 
 **Erste Hilfe:**
 - [Häufige Probleme & Lösungen](FAQ)
-- [Technische Hilfe](Technische-Hilfe)
+- [Wo finde ich Hilfe?](Technische-Hilfe)
 
 **Anleitungen:**
 - [Für Schüler*innen](Anleitungen-Schüler*innen)
