@@ -51,4 +51,3 @@ Diese Anleitung hilft dir dabei, das IT TOOL optimal für deinen Unterricht einz
 
 Wir wünschen Dir viel Erfolg beim Unterrichten mit dem IT TOOL!
 
-Haben Sie Verbesserungsvorschläge oder Feedback zur Plattform? Teilen Sie uns diese gerne im [Forum](https://github.com/learning-circle/support/discussions/categories/ideen) mit.
