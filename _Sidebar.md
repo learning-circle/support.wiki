@@ -11,5 +11,5 @@
 
 **Forum:**
 
-- [Ankündigungen zu Releases](https://github.com/learning-circle/support/discussions/categories/ank%C3%BCndigungen)
 - [FAQ zu Anwendungsfehlern](https://github.com/learning-circle/support/discussions/categories/faq-häufig-gestellte-fragen)
+- [Infos zu vergangenen Releases](https://github.com/learning-circle/support/discussions/categories/ank%C3%BCndigungen)
