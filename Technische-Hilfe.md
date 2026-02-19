@@ -51,7 +51,7 @@ Diese Informationen helfen dem Support erheblich bei der Behebung des Problems!
 
 **Kontaktdaten des Learning Circle Teams:**
 
-* Slack Nachrichten an @Jenny, @Laura und @Justine
+* Slack Nachrichten an @Jenny, @Laura und @Sandrine
 
 * E-Mail: hallo@learning-circle.eu
 
