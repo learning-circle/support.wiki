@@ -14,7 +14,7 @@ So gehst du vor, wenn du Hilfe brauchst. Wir haben einen festen Ablauf. Frag imm
 
 1. **Schüler*innen oder Eltern/Erziehungsberechtigte** informieren Ihre **Lern-Coaches*** z.B. per Whatsapp oder Telefonisch
 2. **Lern-Coaches*** finden im Forum und im Bereich [Fragen und Antworten](https://github.com/learning-circle/support/discussions/categories/fragen-und-antworten) hilfreiche Lösungen. Dort werden häufige Fragen geklärt, typische Fehler beschrieben und passende Lösungen bereitgestellt.
-3. Wenn das Problem nicht gelöst werden konnte, kontaktieren die Lern-Coaches* das Learning-Circle-Team - also den **2nd-Level Support** per Slack oder in dringenden Fällen per Telefon.
+3. Wenn das Problem nicht gelöst werden konnte, kontaktieren die Lern-Coaches* das Learning-Circle-Team - also den **2nd-Level Support** per Slack oder in dringenden Fällen per Telefon (+43 139503480).
 
 
 
