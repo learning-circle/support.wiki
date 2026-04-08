@@ -38,3 +38,15 @@
 ### Ich sehe nur einen schwarzen Bildschirm, wenn ich eine Session starte und kann mein Video nicht teilen
 
 - Prüfe, ob Du einen unterstützten Browser (Chrome, Brave, Edge oder Safari) verwendest.
+- Prüfe die Ton- und Bildeinstellungen in den allgemeinen Einstellungen deines PCs. Sind sie aktiviert? 
+
+### Kamera oder Mikrofon funktionieren nicht, obwohl die PC-Einstellungen richtig eingestellt sind. 
+
+Das kann manchmal am Browser liegen – dort sind die Zugriffsrechte nochmal separat eingestellt. So kannst du das schnell überprüfen:
+
+- Klicke im Browser auf das **Schloss-Symbol** links neben der URL
+- Öffne „Berechtigungen für diese Website“
+- Stelle sicher, dass „Kamera“ auf „Zulassen“ gesetzt ist
+- Prüfe auch, ob „Mikrofon“ auf „Zulassen“ gesetzt ist
+
+
