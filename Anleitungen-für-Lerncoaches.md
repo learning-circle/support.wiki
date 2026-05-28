@@ -8,6 +8,7 @@ Diese Anleitung hilft dir dabei, das IT TOOL optimal für deinen Unterricht einz
 2. Öffne das [Learning-Circle-IT-TOOL](https://learning-circle.app/login) in deinem Browser
 3. Gebe deine Accountdaten ein
 4. Klicke auf "Einloggen"
+5. Wenn du ein Mobilgerät (Tablet, Ipad) verwenden möchtest, installiere bitte zusätzlich noch die Jitsi-App. (Ausführliche Erklärung unter "Du verwendest ein Mobilgertät?")
 
 ### 2. Lerncoachprofil einrichten
 
@@ -36,6 +37,17 @@ Diese Anleitung hilft dir dabei, das IT TOOL optimal für deinen Unterricht einz
 4. Um das Meeting zu beenden, gibt es zwei Möglichkeiten: 
 - Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen 
 - Wenn du "Meeting beenden"auswählst,  ist der Termin beendet und kann nicht wieder gestartet werden
+
+### Du nutzt ein Mobilgerät? (Tablets inkl. Ipads)
+
+In der Standardversion des IT-Tool im Browser sind manche Funktionen für Mobilgeräte eingeschränkt (zB Screensharing). Für Mobilgeräte braucht es daher noch einen kleinen extra Schritt:
+
+1. Installiere zusätzlich die Jitsi App über den App-Store bzw. Play-Store auf dem gewünschten Gerät (Aufwand ca. 2-5min): https://jitsi.org/downloads/
+- Es wird dafür **kein extra Account** bei Jitsi benötigt
+2. Wenn eine Konferenz im IT-Tool gestartet wird, gibt es im unteren Bereich des Bildschirms einen grauen Button für "mit Mobilgerät verwenden"
+3. Durch das Anklicken wird man direkt in die mit dem IT-Tool verknüpfte Jitsi-App weitergeleitet
+- Dort funktioniert dann das Screen Sharing des gesamten Bildschirms
+
 
 ## 🛡️ Datenschutz und Sicherheit
 
