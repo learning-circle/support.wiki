@@ -33,7 +33,7 @@
 
 ### Ich kann meinen Bildschirm nicht teilen
 
-- Prüfe, ob Du ein unterstütztes Gerät verwendest. Safari auf Ipads wird nicht unterstützt.
+- Prüfe, ob Du ein unterstütztes Gerät verwendest. 
 
 ### Ich sehe nur einen schwarzen Bildschirm, wenn ich eine Session starte und kann mein Video nicht teilen
 
