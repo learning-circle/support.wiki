@@ -37,7 +37,7 @@
 - Browserversion: Für alle Laptops (inkl. MacBooks)
 - App-Version: Alle Mobilgeräte (Tablets, Ipads & Smartphones)*
 
-### *Wie verwende ich die "App-Version"
+### *Wie verwende ich die App-Version?
 
 - Installiere die Jitsi App über den App-Store bzw. Play-Store auf dem gewünschten Gerät (Aufwand ca. 2-5min): https://jitsi.org/downloads/
 - Es wird dafür **kein extra Account** bei Jitsi benötigt
