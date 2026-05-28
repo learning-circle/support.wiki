@@ -24,3 +24,7 @@ Mit dieser Anleitung lernst du Schritt für Schritt, wie du die Learning-Circle-
 4. Um das Meeting zu beenden, gibt es zwei Möglichkeiten:  
 - Wenn du "Auflegen" klickst, kannst du dich danach wieder einwählen 
 - Wenn du "Meeting beenden"auswählst, ist der Termin beendet und kann nicht wieder gestartet werden
+
+### Du nutzt ein Mobilgerät? (Tablets inkl. Ipads)
+
+
