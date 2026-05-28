@@ -28,12 +28,22 @@
 ### Welche Geräte, Betriebssysteme und Browser werden unterstützt?
 
 - Geräte: alle
-- Betriebssysteme: generell alle; ABER Ipad OS hat Einschränkungen (kein Screensharing)
+- Betriebssysteme: generell alle; ABER Betriebssysteme von Mobilgeräten verlangen die Nutzung der App-Version, damit Screensharing möglich ist
 - Browser: Chrome, Brave, Edge und Safari. Mit Firefox funktioniert das IT TOOL nicht.
 
 ### Ich kann meinen Bildschirm nicht teilen
 
-- Prüfe, ob Du ein unterstütztes Gerät verwendest. 
+- Prüfe, ob du für die richtige Version für dein Gerät verwendest: 
+- Browserversion: Für alle Laptops (inkl. MacBooks)
+- App-Version: Alle Mobilgeräte (Tablets, Ipads & Smartphones)*
+
+### *Wie verwende ich die "App-Version"
+
+- Installiere die Jitsi App über den App-Store bzw. Play-Store auf dem gewünschten Gerät (Aufwand ca. 2-5min): https://jitsi.org/downloads/
+- Es wird dafür **kein extra Account** bei Jitsi benötigt
+- Wenn eine Konferenz im IT-Tool gestartet wird, gibt es im unteren Bereich des Bildschirms einen grauen Button für "mit Mobilgerät verwenden"
+- Durch das Anklicken wird man direkt in die mit dem IT-Tool verknüpfte Jitsi-App weitergeleitet
+- Dort funktioniert dann das Screen Sharing des gesamten Bildschirms
 
 ### Ich sehe nur einen schwarzen Bildschirm, wenn ich eine Session starte und kann mein Video nicht teilen
 
