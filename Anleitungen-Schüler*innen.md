@@ -29,11 +29,27 @@ Mit dieser Anleitung lernst du Schritt für Schritt, wie du die Learning-Circle-
 
 In der Standardversion des IT-Tool im Browser sind manche Funktionen für Mobilgeräte eingeschränkt (zB Screensharing). Für Mobilgeräte braucht es daher noch einen kleinen extra Schritt:
 
-1. Installiere zusätzlich die Jitsi App über den App-Store bzw. Play-Store auf dem gewünschten Gerät (Aufwand ca. 2-5min): https://jitsi.org/downloads/
-- Es wird dafür **kein extra Account** bei Jitsi benötigt
-2. Wenn eine Konferenz im IT-Tool gestartet wird, gibt es im unteren Bereich des Bildschirms einen grauen Button für "mit Mobilgerät verwenden"
-3. Durch das Anklicken wird man direkt in die mit dem IT-Tool verknüpfte Jitsi-App weitergeleitet
-- Dort funktioniert dann das Screen Sharing des gesamten Bildschirms
+1. Lade die Jitsi Meet App auf dein Mobilgerät herunter
+Du benötigst dafür keinen eigenen Jitsi-Account. Die App kann kostenlos im App Store bzw. Google Play Store heruntergeladen werden.
+
+2. Wichtig: Die Jitsi-App wird nur von der Person benötigt, die ein Mobilgerät verwendet
+
+Nutzt eine Person ein Mobilgerät und die andere einen Laptop/PC, dann öffnet bitte nur die Person am Mobilgerät die Session über die Jitsi-App. Die Person am Laptop/PC kann ganz normal in der Browserversion des IT-Tools bleiben.
+Nutzen beide Personen ein Mobilgerät, dann sollten beide die Session über die Jitsi-App öffnen.
 
 
+3. Melde dich im Learning Circle IT-Tool an
+Öffne das IT-Tool und gehe zu „Deine heutigen Termine“.
 
+4. Wähle deine Session aus
+Tippe auf den Termin, dem du beitreten möchtest.
+
+5. Erlaube den Zugriff auf Mikrofon und Kamera
+Beim ersten Öffnen wirst du gefragt, ob learning-circle.app auf Mikrofon und Kamera zugreifen darf. Bitte klicke auf „Erlauben“.
+
+6. Öffne die Session in der Jitsi-App
+Auf der Session-Seite findest du einen grauen Button „In Jitsi Meet App öffnen“. Tippe darauf, um die Konferenz in der App zu öffnen. Wichtig: Hier noch nicht auf den blauen Button "Konferenz beitreten klicken, sonst findest die Session direkt im IT-Tool statt)
+
+7. Tritt der Konferenz bei
+Die Jitsi-App öffnet sich automatisch -klicke hier anschließend auf „Konferenz beitreten“.
+(Überprüfe bitte auch kurz, ob Mikrofon und Kamera funktionieren)
