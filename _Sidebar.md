@@ -5,7 +5,7 @@
 - [Für Lern-Coaches*](Anleitungen-für-Lerncoaches)
 
 **Erste Hilfe:**
-- [FAQ: Häufige Probleme & Lösungen](
+- [FAQ: Häufige Probleme & Lösungen]
 - [Wo finde ich Hilfe?](Technische-Hilfe)
 
 
