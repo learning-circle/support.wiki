@@ -45,6 +45,8 @@
 - Durch das Anklicken wird man direkt in die mit dem IT-Tool verknüpfte Jitsi-App weitergeleitet
 - Dort funktioniert dann das Screen Sharing des gesamten Bildschirms
 
+*Ausführliche Anleitung:*
+
 ### Ich sehe nur einen schwarzen Bildschirm, wenn ich eine Session starte und kann mein Video nicht teilen
 
 - Prüfe, ob Du einen unterstützten Browser (Chrome, Brave, Edge oder Safari) verwendest.
